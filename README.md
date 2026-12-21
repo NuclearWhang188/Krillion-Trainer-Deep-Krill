@@ -3,7 +3,7 @@
 A dark-mode speed-trivia training web app built for **Krillion** players to drill obscure recall, multi-question runs, and deep-cut vocabulary under pressure.
 
 > **Playable Build:** `[https://apps.abacus.ai/chatllm/share/artifact/c80a8e588:7874d2856]`
-
+  If you wish you can download the .html file i have provided. you may alter the file and post it yours all i want is for some credit and not to sell it in any way. that includes donations or any sort of way where you make a profit.
 ---
 
 ## What It Is
